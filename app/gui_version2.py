@@ -64,7 +64,7 @@ class App:
         """
         PRESS <S> - SHUFFLE
         """
-        for _ in range(100):
+        for _ in range(67):
             p_moves = self.puzzle.list_of_possible_moves()
             r_move = random.choice(p_moves)
             self.puzzle = Puzzle(self.puzzle.move(r_move))
